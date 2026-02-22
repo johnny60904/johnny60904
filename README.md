@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi, I'm Zi Cheng Huang : )
 
-<!--
-**johnny60904/johnny60904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems thinker exploring software engineering through structured design and deep practice.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Naturally inclined toward systemized and structured thinking
+- Learning software engineering through implementation and refinement
+- Recently focused on architectural thinking and domain modeling
+
+## Current Project
+
+Building a PowerShell 7.5+ module project using:
+
+- Domain-Driven Design (DDD)
+- Clean Architecture
+- Class-based modular design
+- API stability & error contract consistency & streaming pipeline design
+
+## Technologies
+
+- PowerShell (Core) with .NET API
+- JavaScript / Node.js
+- HTML / CSS
+- Git
+- x86 Assembly (experimental reverse engineering)
+
+## Philosophy
+
+> Learn deeply.  
+> Build structurally.  
+> Refine continuously.
