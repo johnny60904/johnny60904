@@ -1,25 +1,36 @@
-## Hi, I'm Zi Cheng Huang : )
+# ⚡ Hi, I'm Zi Cheng Huang (黃子誠) : )
 
-Systems thinker exploring software engineering through structured design and deep practice.
+An Operations Expert and Self-Driven Technologist with **12+ years of core retail operations experience**, now pioneering **Advanced Human-AI Collaboration** and **Workflow Automation**. 
 
-## About Me
+I possess a deep-seated obsession with systemic principles, defensive architecture, and eliminating workflow friction through automated programming and structured prompt engineering.
 
-- Naturally inclined toward systemized and structured thinking
-- Learning software engineering through implementation and refinement
-- Recently focused on architectural thinking and domain modeling
+---
 
-## Technologies
+## 🛠️ Core Capabilities & Core Competencies
 
-- PowerShell (Core) with .NET API
-- C# (.NET Core)
-- Java
-- JavaScript / TypeScript / Node.js
-- HTML / CSS
-- Git
-- x86 Assembly (experimental reverse engineering)
+*   **Advanced Human-AI Co-Piloting:** Mastering context-engineering, state transfer prompting, and semantic constraints to systematically accelerate technical knowledge extraction and mitigate LLM hallucination.
+*   **Workflow & Process Automation:** Expert in engineering modular automation pipelines and low-level data-stream sanitizers via **PowerShell Core** to eliminate manual administrative friction.
+*   **Defensive Software Architecture:** Proficient in designing deterministic, highly decoupled systems utilizing **Java 21**, **C# (.NET Core)**, Domain-Driven Design (DDD), Clean Architecture, and CQRS patterns.
 
-## Philosophy
+---
 
-> Learn deeply.  
-> Build structurally.  
-> Refine continuously.
+## 💻 Tech Stack & Tooling Ecosystem
+
+*   **Automation & Scripting:** PowerShell Core, Playwright (E2E Automated Testing), Bash
+*   **Backend Languages:** Java 21, C#, .NET Core, Node.js, TypeScript, JavaScript
+*   **Low-Level / Foundations:** x86 Assembly, Memory Analysis & Runtime Modification, Static AST Analysis
+*   **Engineering Infrastructure:** Git/GitHub (with GPG Secure Signing), Nginx, Linux, SSH
+
+---
+
+## 🚀 Featured Architectural Masterpiece
+*   **[legacy-platform-acl](https://github.com)** (or your exact repo link)
+    *   *A robust Anti-Corruption Layer (ACL) meticulously engineered in pure, frameworkless Java 21 to shield modern core domain models from a highly coupled legacy monolithic platform.* Featuring a compile-time safe temporal engine, dual-layer asymmetric forensic exceptions, and zero-allocation algorithmic math.
+
+---
+
+## ⚓ Professional Philosophy
+
+> **Dissect the underlying mechanics.**  
+> **Build ironclad defensive boundaries.**  
+> **Maximize operational velocity through Human-AI Collaboration.**
