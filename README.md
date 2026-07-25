@@ -24,7 +24,7 @@ I possess a deep-seated obsession with systemic principles, defensive architectu
 ---
 
 ## 🚀 Featured Architectural Masterpiece
-*   **[legacy-platform-acl](https://github.com)** (or your exact repo link)
+*   **[legacy-platform-acl]([https://github.com](https://github.com/johnny60904/legacy-platform-acl))**
     *   *A robust Anti-Corruption Layer (ACL) meticulously engineered in pure, frameworkless Java 21 to shield modern core domain models from a highly coupled legacy monolithic platform.* Featuring a compile-time safe temporal engine, dual-layer asymmetric forensic exceptions, and zero-allocation algorithmic math.
 
 ---
