@@ -19,7 +19,7 @@ I possess a deep-seated obsession with systemic principles, defensive architectu
 *   **Automation & Scripting:** PowerShell Core, Playwright (E2E Automated Testing), Bash
 *   **Backend Languages:** Java, C#, .NET Core, Node.js, TypeScript, JavaScript
 *   **Low-Level / Foundations:** x86 Assembly, Memory Analysis & Runtime Modification, Static AST Analysis
-*   **Engineering Infrastructure:** Git/GitHub (with GPG Secure Signing), Nginx, Linux, SSH
+*   **Engineering Infrastructure:** Git/GitHub (with GPG / SSH Secure Signing), Nginx, Linux, SSH
 
 ---
 
